@@ -538,16 +538,11 @@
   }
 
   .work-item {
-    aspect-ratio: 4/3;
+    aspect-ratio: 16/9;
     background: var(--card);
     position: relative;
     overflow: hidden;
     cursor: pointer;
-  }
-
-  .work-item:first-child {
-    grid-column: 1 / 3;
-    aspect-ratio: 16/9;
   }
 
   .work-item-bg {
@@ -575,7 +570,7 @@
   }
 
   a.work-item { display: block; color: inherit; text-decoration: none; }
-  a.work-item .work-item-label { opacity: 1; transform: none; padding-top: 4rem; background: linear-gradient(to top, rgba(8,8,8,0.95) 45%, transparent); }
+  a.work-item .work-item-label { opacity: 1; transform: none; padding-top: 2.5rem; background: linear-gradient(to top, rgba(8,8,8,0.95) 45%, transparent); }
 
   .work-item-cat {
     font-size: 0.65rem;
@@ -729,7 +724,6 @@
     .about, .contact { grid-template-columns: 1fr; gap: 3rem; }
     .about-visual { aspect-ratio: 4/5; }
     .work-grid { grid-template-columns: 1fr; }
-    .work-item:first-child { grid-column: 1; }
     footer { flex-direction: column; gap: 1rem; text-align: center; }
   }
 </style>
@@ -826,7 +820,7 @@
       <div class="section-tag">Portafolio</div>
       <h2 class="section-title">TRABAJO<br>RECIENTE</h2>
     </div>
-    <a href="#contacto" class="btn-ghost" style="font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); text-decoration:none;">Ver todo</a>
+    <a href="https://www.instagram.com/leonfilmms/" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); text-decoration:none;">Ver todo</a>
   </div>
 
   <div class="work-grid">
@@ -838,26 +832,40 @@
       </div>
     </a>
     <a class="work-item" href="https://www.instagram.com/reel/Dg4F1waN7EE/" target="_blank" rel="noopener" aria-label="Ver video: Vista aérea">
-      <div class="work-item-bg" style="background: url('vista-aerea.jpg') center/cover no-repeat;"></div>
+      <div class="work-item-bg" style="background: url('vista-aerea.jpg') top/cover no-repeat;"></div>
       <div class="work-item-label">
         <div class="work-item-cat">Drone · Ver video →</div>
         <div class="work-item-title">VISTA AÉREA</div>
       </div>
     </a>
-    <div class="work-item">
-      <div class="work-item-bg" style="background: linear-gradient(135deg, #100014, #08080d);"></div>
+    <a class="work-item" href="https://youtu.be/hvBixY3tJeI" target="_blank" rel="noopener" aria-label="Ver video: Showreel">
+      <div class="work-item-bg" style="background: url('showreel.jpg') center/cover no-repeat;"></div>
       <div class="work-item-label">
-        <div class="work-item-cat">Empresarial</div>
-        <div class="work-item-title">BRANDING CORP</div>
+        <div class="work-item-cat">Edición · Ver video →</div>
+        <div class="work-item-title">SHOWREEL</div>
       </div>
-    </div>
-    <div class="work-item">
-      <div class="work-item-bg" style="background: linear-gradient(135deg, #14100a, #0d0d0d);"></div>
+    </a>
+    <a class="work-item" href="https://youtu.be/D9O-Pyj2vxY" target="_blank" rel="noopener" aria-label="Ver video: Clara">
+      <div class="work-item-bg" style="background: url('clara.jpg') center/cover no-repeat;"></div>
       <div class="work-item-label">
-        <div class="work-item-cat">Emprendimiento</div>
-        <div class="work-item-title">LANZAMIENTO</div>
+        <div class="work-item-cat">Animación con IA · Ver video →</div>
+        <div class="work-item-title">CLARA</div>
       </div>
-    </div>
+    </a>
+    <a class="work-item" href="https://www.instagram.com/reel/Dg2elSuxygX/" target="_blank" rel="noopener" aria-label="Ver video: Fuegos Artificiales">
+      <div class="work-item-bg" style="background: url('fuegos-artificiales.jpg') center/cover no-repeat;"></div>
+      <div class="work-item-label">
+        <div class="work-item-cat">Drone · Ver video →</div>
+        <div class="work-item-title">FUEGOS ARTIFICIALES</div>
+      </div>
+    </a>
+    <a class="work-item" href="https://www.instagram.com/reel/Dg3xWEmuqZL/" target="_blank" rel="noopener" aria-label="Ver video: Desfile">
+      <div class="work-item-bg" style="background: url('desfile.jpg') center/cover no-repeat;"></div>
+      <div class="work-item-label">
+        <div class="work-item-cat">Evento · Ver video →</div>
+        <div class="work-item-title">DESFILE</div>
+      </div>
+    </a>
   </div>
 </section>
 
