@@ -395,6 +395,24 @@
     margin-bottom: 0.8rem;
   }
 
+  .service-cover {
+    display: block;
+    position: relative;
+    margin: -2.5rem -2rem 1.8rem;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+  }
+
+  .service-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .service-card:hover .service-cover img { transform: scale(1.04); }
+
   .service-link {
     display: inline-block;
     margin-top: 1.5rem;
@@ -780,8 +798,9 @@
 
   <div class="services-grid">
     <div class="service-card">
-      <div class="service-num">01</div>
-      <div class="service-icon">▶</div>
+      <a class="service-cover" href="https://youtu.be/bQO7xx8pSyU" target="_blank" rel="noopener" aria-label="Ver video: Reto Unión de Ciclistas Capilla de Guadalupe 2025">
+        <img src="https://i.ytimg.com/vi/bQO7xx8pSyU/maxresdefault.jpg" alt="Portada del video Reto Unión de Ciclistas Capilla de Guadalupe 2025" width="1280" height="720" loading="lazy">
+      </a>
       <div class="service-name">EVENTOS DEPORTIVOS</div>
       <p class="service-desc">Capturamos la energía, velocidad y emoción de competencias, torneos y eventos deportivos. Edición dinámica que transmite la intensidad del momento.</p>
       <a class="service-link" href="https://youtu.be/bQO7xx8pSyU" target="_blank" rel="noopener" aria-label="Ver video de eventos deportivos en YouTube">Ver video →</a>
